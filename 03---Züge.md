@@ -18,3 +18,15 @@ Sollte eine Nachricht auftauchen das der Zug nicht hinzugefügt werden konnte, s
 Das auswählen eines Zuges ist ganz einfach. Wählen sie dazu einfach den Eintrag des Zuges im Tab "Züge" aus. Wenn der Zug ausgewählt wurde ist der Name des Zuges im Bereich rechts daneben zu sehen.
 
 _**Wichtig:** Alle Arten der Bearbeitung bei Zügen werden stehts auf den aktuell ausgewählten Zug angewandt._
+
+# Zug löschen
+
+Das Löschen eines Zuges ist sehr simpel. Wählen sie dazu einfach nur den Zug aus, den sie löschen wollen und klicken sie im Menü unter "Bearbeiten>Zug" auf "Löschen". Oder wählen sie Löschen im Context Menü der Züge aus.
+
+# Zug bearbeiten
+
+Um die Grundeinstellungen des Zuges nocheinmal zu bearbeiten wählen sie auch wieder zunächst den zu bearbeitenden Zug aus. Dann können sie im Context Menü unter "Zug bearbeiten" oder im Menü unter "Bearbeiten>Zug>Zug bearbeiten" das Bearbeitungsfenster des Zuges ändern. Hier können sie die normale, minimale und maximale Geschwindigkeit, den Namen und die Standardfahrtrichtung des Zuges verändern. Die Funktion dieser Werte ist in diesem Wikieintrag unter "Zug hinzufügen beschrieben".
+
+# Zug öffnen
+
+Sie können auch das Menü eines Zuges öffnen. Über dieses können sie dann auch die Fahrtrichtung des Zuges sowie die Geschwindigkeit genauer kontrollieren. Das Menü aufzurufen muss der entsprechende Zug auch wieder ausgewählt werden. Dann kann über den Contextmenüeintrag "Öffnen" oder im Menü unter "Bearbeiten>Zug>Öffnen" geöffnet werden.
