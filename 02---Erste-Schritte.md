@@ -12,4 +12,4 @@ Nach erfolgreicher auswahl des Com-Ports überprüft die Anwendung nun noch einm
 
 # Wie geht es weiter
 
-Jetzt sollte das Hauptfenster erscheinen. Von diesem aus steuern sie ihr Vorgehen. Die Funktionen dieses Fensters können sie in einem externen Eintrag nachlesen.
+Jetzt sollte das Hauptfenster erscheinen. Von diesem aus steuern sie ihr Vorgehen. Die Funktionen dieses Fensters können sie in den folgenden Einträgen nachlesen.
