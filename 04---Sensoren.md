@@ -1,6 +1,6 @@
 # Sensor hinzufügen
 
-Sensoren werden automatisch beim erstellen einer Strecke miterstellt. Für weitere Informationen zum erstellen einer neuen Strecke bitte hier klicken: *Link wird in zukunft hinzugefügt*
+Sensoren werden automatisch beim erstellen einer Strecke miterstellt. Für weitere Informationen zum erstellen einer neuen Strecke bitte hier klicken: *Link wird in Zukunft hinzugefügt*
 
 # Sensor bearbeiten
 
